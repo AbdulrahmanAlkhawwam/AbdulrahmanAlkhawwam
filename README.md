@@ -57,7 +57,6 @@ from the database to the last pixel. Mostly backend and full-stack work, with Ar
 | Project | What it is | Stack | Started |
 |---|---|---|---|
 | **[claude-linux-profiles](https://github.com/AbdulrahmanAlkhawwam/claude-linux-profiles)** | Run several Claude Desktop accounts side by side on Linux, with a GTK profile picker. | Python · GTK | Dec 2026 |
-| **[Ninja Sync](https://github.com/AbdulrahmanAlkhawwam/ninja-store-sync)** | Windows tray app that keeps an online store in step with the shop's accounting system: prices, stock and orders, every 5 minutes, read-only on the accounting side. | Flutter (Windows) · SQL Server | Sep 2026 |
 | **Dinar** | Personal finance product for Android and the web: wallets, income and payment categories, operation history. Made of four repos: [mobile app](https://github.com/AbdulrahmanAlkhawwam/Dinar) ([download](https://github.com/AbdulrahmanAlkhawwam/Dinar/releases)) · [API](https://github.com/AbdulrahmanAlkhawwam/Dinar-api) · [web app](https://github.com/AbdulrahmanAlkhawwam/Dinar-web) ([live](https://dinar-web-xi.vercel.app)) · [landing page](https://github.com/AbdulrahmanAlkhawwam/Dinar-landing-page) ([live](https://dinar-landing-page.vercel.app)) | Flutter · sqflite · NestJS · Prisma · PostgreSQL · Next.js 16 | Aug 2024 |
 
 ### Work with me
