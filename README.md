@@ -1,7 +1,9 @@
 <h1 align="center">Hi, I'm Abdulrahman Alkhawwam 👋</h1>
 
 <p align="center">
-  Full-stack & Flutter developer in Damascus, Syria · Founder of
+  Full-stack & Flutter developer in Damascus, Syria.
+  <br/>
+  Developer at <a href="https://ejad.solutions"><b>Ejad Solutions</b></a> · Founder of
   <a href="https://kwmlab.vercel.app"><b>KWM Lab</b></a>, a software & digital product studio.
   <br/>
   <i>Ideas engineered into reality.</i>
@@ -15,6 +17,23 @@
 </p>
 
 ---
+
+### Where I work
+
+<table>
+  <tr>
+    <td align="center" width="260">
+      <a href="https://ejad.solutions"><img src="assets/ejad-logo.png" height="80" alt="Ejad Solutions logo"/></a>
+      <br/><b>Ejad Solutions</b>
+      <br/><sub>Developer · AI integration, software products and enterprise systems</sub>
+    </td>
+    <td align="center" width="260">
+      <a href="https://kwmlab.vercel.app"><img src="assets/kwmlab-logo.svg" height="80" alt="KWM Lab logo"/></a>
+      <br/><b>KWM Lab</b>
+      <br/><sub>Founder · Software & digital product studio</sub>
+    </td>
+  </tr>
+</table>
 
 ### What I do
 
