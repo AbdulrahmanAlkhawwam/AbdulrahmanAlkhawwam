@@ -1,22 +1,28 @@
 <h1 align="center">Hi, I'm Abdulrahman Alkhawwam 👋</h1>
 
 <p align="center">
-  Full-stack & Flutter developer in Damascus, Syria.
-  <br/>
   <b>Software Engineering Intern</b> at <a href="https://ejad.solutions"><b>Ejad Solutions</b></a>
-  <br/>
-  Flutter Developer | UI/UX Designer | AI-Assisted Development & Design | Manual QA Tester
-  <br/>
-  Founder of <a href="https://kwmlab.vercel.app"><b>KWM Lab</b></a>, a software & digital product studio.
-  <br/>
-  <i>Ideas engineered into reality.</i>
+  &nbsp;·&nbsp;
+  <b>Founder</b> of <a href="https://kwmlab.vercel.app"><b>KWM Lab</b></a>
 </p>
 
 <p align="center">
-  <a href="https://kwmlab.vercel.app"><img src="https://img.shields.io/badge/KWM%20Lab-001429?style=flat-square&logo=vercel&logoColor=66b2ff" alt="KWM Lab website"/></a>
-  <a href="https://www.linkedin.com/company/kwm-lab/"><img src="https://img.shields.io/badge/LinkedIn-004c99?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://t.me/KWMLab"><img src="https://img.shields.io/badge/Telegram-004c99?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/></a>
-  <a href="mailto:abd.kwm@gmail.com"><img src="https://img.shields.io/badge/Email-004c99?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <code>Flutter Developer</code>&nbsp;
+  <code>UI/UX Designer</code>&nbsp;
+  <code>AI-Assisted Development &amp; Design</code>&nbsp;
+  <code>Manual QA Tester</code>
+</p>
+
+<p align="center">
+  <sub>📍 Damascus, Syria &nbsp;·&nbsp; <i>Ideas engineered into reality.</i></sub>
+</p>
+
+<p align="center">
+  <a href="https://ejad.solutions"><img src="https://img.shields.io/badge/Ejad%20Solutions-2E9E5B?style=for-the-badge" alt="Ejad Solutions"/></a>
+  <a href="https://kwmlab.vercel.app"><img src="https://img.shields.io/badge/KWM%20Lab-004C99?style=for-the-badge" alt="KWM Lab"/></a>
+  <a href="https://www.linkedin.com/company/kwm-lab/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://t.me/KWMLab"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="mailto:abd.kwm@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
