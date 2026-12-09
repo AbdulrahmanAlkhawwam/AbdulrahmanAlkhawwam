@@ -51,13 +51,6 @@ from the database to the last pixel. Mostly backend and full-stack work, with Ar
 | **[Ninja Sync](https://github.com/AbdulrahmanAlkhawwam/ninja-store-sync)** | Windows tray app that keeps an online store in step with the shop's accounting system: prices, stock and orders, every 5 minutes, read-only on the accounting side. | Flutter (Windows) · SQL Server |
 | **[claude-linux-profiles](https://github.com/AbdulrahmanAlkhawwam/claude-linux-profiles)** | Run several Claude Desktop accounts side by side on Linux, with a GTK profile picker. | Python · GTK |
 
-### GitHub stats
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=AbdulrahmanAlkhawwam&show_icons=true&hide_border=true&count_private=true&bg_color=001429&title_color=66b2ff&icon_color=66b2ff&text_color=f2f2f2" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulrahmanAlkhawwam&layout=compact&hide_border=true&bg_color=001429&title_color=66b2ff&text_color=f2f2f2" alt="Top languages"/>
-</p>
-
 ### Work with me
 
 Have an idea for a website, app or system? Message **KWM Lab** on
