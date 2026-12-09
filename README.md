@@ -18,23 +18,6 @@
 
 ---
 
-### Where I work
-
-<table>
-  <tr>
-    <td align="center" width="260">
-      <a href="https://ejad.solutions"><img src="assets/ejad-logo.png" height="80" alt="Ejad Solutions logo"/></a>
-      <br/><b>Ejad Solutions</b>
-      <br/><sub>Developer · AI integration, software products and enterprise systems</sub>
-    </td>
-    <td align="center" width="260">
-      <a href="https://kwmlab.vercel.app"><img src="assets/kwmlab-logo.svg" height="80" alt="KWM Lab logo"/></a>
-      <br/><b>KWM Lab</b>
-      <br/><sub>Founder · Software & digital product studio</sub>
-    </td>
-  </tr>
-</table>
-
 ### What I do
 
 I design, build and maintain websites, mobile apps and custom systems for businesses,
