@@ -3,8 +3,11 @@
 <p align="center">
   Full-stack & Flutter developer in Damascus, Syria.
   <br/>
-  Developer at <a href="https://ejad.solutions"><b>Ejad Solutions</b></a> · Founder of
-  <a href="https://kwmlab.vercel.app"><b>KWM Lab</b></a>, a software & digital product studio.
+  <b>Software Engineering Intern</b> at <a href="https://ejad.solutions"><b>Ejad Solutions</b></a>
+  <br/>
+  Flutter Developer | UI/UX Designer | AI-Assisted Development & Design | Manual QA Tester
+  <br/>
+  Founder of <a href="https://kwmlab.vercel.app"><b>KWM Lab</b></a>, a software & digital product studio.
   <br/>
   <i>Ideas engineered into reality.</i>
 </p>
