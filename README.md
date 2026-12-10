@@ -56,6 +56,7 @@ from the database to the last pixel. Mostly backend and full-stack work, with Ar
 
 | Project | What it is | Stack | Started |
 |---|---|---|---|
+| **[scan2cad](https://github.com/AbdulrahmanAlkhawwam/scan2cad)** | Scan a home with your phone camera and get AutoCAD files: measures rooms live in AR, lets you check and fix every size, joins rooms into one home, and exports a 2D floor plan DXF, a 3D model DXF and a sizes PDF. Arabic and English. [Download APK](https://github.com/AbdulrahmanAlkhawwam/scan2cad/releases/latest) | Flutter · ARCore / ARKit · DXF · PDF | Dec 2026 |
 | **[claude-linux-profiles](https://github.com/AbdulrahmanAlkhawwam/claude-linux-profiles)** | Run several Claude Desktop accounts side by side on Linux, with a GTK profile picker. | Python · GTK | Dec 2026 |
 | **Dinar** | Personal finance product for Android and the web: wallets, income and payment categories, operation history. Made of four repos: [mobile app](https://github.com/AbdulrahmanAlkhawwam/Dinar) ([download](https://github.com/AbdulrahmanAlkhawwam/Dinar/releases)) · [API](https://github.com/AbdulrahmanAlkhawwam/Dinar-api) · [web app](https://github.com/AbdulrahmanAlkhawwam/Dinar-web) ([live](https://dinar-web-xi.vercel.app)) · [landing page](https://github.com/AbdulrahmanAlkhawwam/Dinar-landing-page) ([live](https://dinar-landing-page.vercel.app)) | Flutter · sqflite · NestJS · Prisma · PostgreSQL · Next.js 16 | Aug 2024 |
 
