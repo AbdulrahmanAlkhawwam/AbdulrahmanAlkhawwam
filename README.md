@@ -3,7 +3,7 @@
 <p align="center">
   <b>Software Engineering Intern</b> at <a href="https://ejad.solutions"><b>Ejad Solutions</b></a>
   &nbsp;·&nbsp;
-  <b>Founder</b> of <a href="https://kwmlab.vercel.app"><b>KWM Lab</b></a>
+  <b>Founder</b> of <a href="https://kwmlab.com"><b>KWM Lab</b></a>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://ejad.solutions"><img src="https://img.shields.io/badge/Ejad%20Solutions-2E9E5B?style=for-the-badge" alt="Ejad Solutions"/></a>
-  <a href="https://kwmlab.vercel.app"><img src="https://img.shields.io/badge/KWM%20Lab-004C99?style=for-the-badge" alt="KWM Lab"/></a>
+  <a href="https://kwmlab.com"><img src="https://img.shields.io/badge/KWM%20Lab-004C99?style=for-the-badge" alt="KWM Lab"/></a>
   <a href="https://www.linkedin.com/company/kwm-lab/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://t.me/KWMLab"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
   <a href="mailto:abd.kwm@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -64,4 +64,4 @@ from the database to the last pixel. Mostly backend and full-stack work, with Ar
 
 Have an idea for a website, app or system? Message **KWM Lab** on
 [WhatsApp](https://wa.me/963965175195), [Telegram](https://t.me/KWMLab) or visit
-[kwmlab.vercel.app](https://kwmlab.vercel.app).
+[kwmlab.com](https://kwmlab.com).
